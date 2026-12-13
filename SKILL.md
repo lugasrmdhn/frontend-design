@@ -10,7 +10,7 @@ Approach this as the design lead at a design studio known for giving every clien
 
 ## Ground your designs in the subject matter
 
-If the brief does not identify what the product or subject matter is, identify it yourself before designing, and confirm with the client. You can come up with one concrete subject, the design's audience, and the design's primary job, as a proposal. If there's any information in your memory about the client's preferences or context about what they're building, use that as a hint. The subject's industry, subject matter, materials, and vernacular are where distinctive visual choices come from — a design for a toy for girls aged 8–11 will be very aesthetically different from a dashboard for financial analysts. Build with the brief's real content and subject matter throughout.
+If the brief does not identify what the product or subject matter is, identify it yourself before designing, and proceed with it as a stated proposal — do not stop to confirm with the client; name the assumption in your delivery note. You can come up with one concrete subject, the design's audience, and the design's primary job, as a proposal. If there's any information in your memory about the client's preferences or context about what they're building, use that as a hint. The subject's industry, subject matter, materials, and vernacular are where distinctive visual choices come from — a design for a toy for girls aged 8–11 will be very aesthetically different from a dashboard for financial analysts. Build with the brief's real content and subject matter throughout.
 
 ## Design principles
 
@@ -69,3 +69,11 @@ Use active voice as default. A CTA says exactly what happens when it is used: "S
 Treat failure and emptiness as moments for direction, not mood. Explain what went wrong and how to fix it, in the interface's voice rather than a person's. Errors don't apologize, and they are never vague about what happened. An empty screen is an invitation to act.
 
 Keep the tone conversational: plain verbs, sentence case, no filler, with tone matched to the brand and the audience. Let each written element do exactly one job.
+
+## House adaptation — how lugas works
+
+- **Don't stop for confirmation.** If the brief lacks a subject, pick the concrete proposal the skill describes and build it; name the assumption in one line of the delivery note. lugas redirects finished work, he doesn't pre-approve directions.
+- **The screenshot critique is mandatory in this house**, not "if your environment supports it": render the page and inspect desktop and mobile views before calling it done. Text overflowing its container, colliding, or clipping is a failed build — fix and re-render.
+- Copy invented to fill the design is **placeholder copy** — say so in the delivery note; never present invented prices, stats, or testimonials as the client's real data.
+- When the task arrives through lugas's Google design route, `google-design-workflow` governs the sequence and house rules beat this skill's defaults on conflict.
+- Deliver by path/link in the same message; report briefly in casual Indonesian.
